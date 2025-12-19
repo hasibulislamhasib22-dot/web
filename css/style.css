@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+}
+ul li a{
+text-decoration: none;
+}
+
+.container{
+   width: 1320px;
+   margin: 0 auto;
+
+}
+.headerPart{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0;
+}
+.menubar ul{
+    display: flex;
+    gap: 45px;
+}
+.menubar ul li{
+    list-style: none;
+}
+.menubar ul li a{
+    color: black;
+    line-height: 22px;
+    font-family: "Rubik", sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+.headarbtn{
+    background: #5E3BEE;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 50px;
+    border: none;
+}
